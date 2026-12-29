@@ -195,6 +195,57 @@ footer {
   text-align: center;
 }
 
+
+.card a{
+  display: inline-block;
+  margin-top: 12px;
+    color: #c4b5fd;
+font-size: 14px;
+  text-decoration: none;
+
+}
+
+
+.card a:hover {
+  text-decoration: underline;
+}
+
+.card.soon {
+  border-style: dashed;
+  text-align: center;
+}
+
+#about .card p {
+  line-height: 1.7;
+}
+
+.card ul {
+  margin: 0;
+  padding-left: 18px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+
+
+
+#contact .buttons {
+  justify-content: center;
+}
+
+footer {
+  padding: 24px 16px;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 14px;
+  text-align: center;
+}
+
+
+
+
+
 /* 7. Screen sizes: keep these last */
 @media (min-width: 640px) {
   h1 { font-size: 72px; }
